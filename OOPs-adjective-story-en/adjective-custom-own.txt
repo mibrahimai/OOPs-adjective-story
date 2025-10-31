@@ -1,0 +1,31 @@
+# Custom test adjectives - copy these into the program when choosing option 2
+# (one per prompt). These are for  to paste your own input.
+# The story asks for 23 adjectives, so this file now contains 23 entries you can
+# copy/paste in order when the program prompts for each adjective.
+
+bouncy
+sneaky
+zesty
+velvety
+whimsical
+brisk
+golden
+fizzy
+mellow
+crisp
+misty
+rusty
+sprightly
+plush
+glistening
+tender
+brave
+coal-black
+sunny
+fuzzy
+serene
+sparky
+glowing
+
+# Usage: open this file, copy one adjective per line and paste into the program
+# when it asks for adjective 1, 2, ... (or enter them manually). Do not rename

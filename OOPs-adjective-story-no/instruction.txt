@@ -1,0 +1,4 @@
+from the root OOPs-adjective-story-no
+1.cd OOPs-adjective-story-no
+2.javac -d out src/Main.java
+3.java -cp out Main
